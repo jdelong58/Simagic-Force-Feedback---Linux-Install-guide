@@ -267,3 +267,10 @@ SIMAGIC Alpha Mini: Invalid code 768 type 1
 ```
 
 **Ignore them.** They are caused by Simagic proprietary HID button codes and do not affect FFB.
+
+## Credits
+
+Force feedback driver by [JacKeTUs](https://github.com/JacKeTUs) —
+[simagic-ff](https://github.com/JacKeTUs/simagic-ff) (GPL-2.0).
+All driver code, including [hid-simagic.c](https://github.com/JacKeTUs/simagic-ff/blob/master/hid-simagic.c),
+is their work. This guide only covers installation on SteamOS.
